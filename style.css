@@ -1,0 +1,194 @@
+.ent{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    margin-bottom: 100px;
+    background-color: rgb(202, 169, 169);
+    padding: 10px;
+    
+}
+.one{
+    display: flex;
+    justify-content: space-around;
+}
+.img{
+    width: 35%;
+    margin-left: 60%;
+}
+.P1{ 
+    /*border: 2px solid black;*/
+    width: 100%;
+    height: 150%;   
+    padding: 80px;
+    padding-top: 0%;
+}
+.t ul{
+    display: flex;
+    gap: 8px;
+    text-transform: uppercase;
+    color: black;
+    
+}
+.t ul li a{
+     text-decoration: none;
+     color: black;
+}
+.t ul li{
+   
+    list-style: none;
+    gap: 20px;
+    /*margin-top: -50px;*/
+    
+    
+}
+.one .p .g{
+    font-size:large;
+}
+.cont{
+    display: flex;
+    justify-content: space-around;
+}
+.b{
+    border: 2px solid rgb(235, 70, 70);
+    padding-top: 15px;
+    height: 13%;
+    width: 17%;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 45px;
+}
+.b1{
+    padding-top: 30px;
+}
+.q{
+    /*text-align: center;*/
+}
+h1{
+    text-align: center;
+}
+.l{
+    color:  rgb(235, 70, 70);
+}
+.i{
+    width: 390px;
+    height: 290px;
+}
+.tr{
+    display: flex;
+    margin-top: 35px;
+    justify-content: center;
+}
+.m{
+    margin-right: 30%;
+    margin-top: 35px;
+}
+hr{
+    width: 250px;
+}
+.k{
+     margin-left: 30%;
+}
+button{
+    background-color: red;
+}
+.about-1{
+    display: flex;
+    /*gap: 50px;*/
+    justify-content: center;
+ }
+ .imgs{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding-top: 30px;
+ }
+ .team-1{
+    font-size: larger;
+    justify-content: center;
+    display: flex;
+ }
+  li a:hover{
+    text-decoration: none;
+    color: red;
+ }
+ fieldset{
+    border: 1px solid black;
+    padding: 10px;
+    width: 200px;
+    height: 300px;
+ }
+    fieldset {
+        text-align: center;
+        border-color: red;
+    }
+    a.red{
+        text-decoration: none;
+        color: red;
+    }
+    a.black{
+        text-decoration: none;
+        color: black;
+    } 
+   .plan{
+    display: flex;
+    gap: 50px;
+    justify-content: right;
+        margin-right: 100px;
+        margin-top: -100px;
+
+   }
+   .img2{
+    display: flex;
+    gap: 50px;
+    justify-content: left;
+    margin-left: 100px;
+    width: 500px;
+    height: 400px;
+    margin-bottom:-300px;
+   }
+   
+   
+   ol li ::before{
+    color: red;
+    font-size: larger;
+   }
+   footer{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    font-size: larger;
+    margin-top: 50px;
+   }
+    .milieu{
+     gap: 50px;
+     justify-content: center;
+     font-size: larger;
+    }
+    .btn{
+        display: flex;
+        /*gap: 10px;*/
+        justify-content: right;
+        margin-top: 20px;
+        padding: 20px;
+        color: red;
+        width: 50px;
+    }
+    .btn button{
+        background-color: red;
+        color: white;
+        border-radius: 5px;
+        border-color: red;
+        padding: 6px;
+        width: 100px;
+    }
+    #contact{
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        padding-top: 20px;
+    }
+    .button{
+        background-color: white;
+        color: red;
+        
+    }
